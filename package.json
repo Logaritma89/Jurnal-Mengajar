@@ -1,0 +1,10 @@
+
+{
+  "name": "journal-mengajar-pro",
+  "version": "1.0.0",
+  "description": "Teaching journal application for Android",
+  "main": "index.html",
+  "keywords": ["pwa", "android", "teacher", "journal"],
+  "author": "Journal Pro Team",
+  "license": "MIT"
+}
